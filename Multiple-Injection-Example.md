@@ -33,7 +33,7 @@ module.exports = app.toTree();
 ```html
 <!-- app/index.html -->
 ...
-{{content for 'ember-index-content-1'}}
+{{content-for 'ember-index-content-1'}}
 
 <!DOCTYPE html>
 <html>
@@ -41,7 +41,7 @@ module.exports = app.toTree();
      ....
   </head>
   <body>
-     {{content for 'ember-index-content-2'}}
+     {{content-for 'ember-index-content-2'}}
       ...
   </body>
 </html>
