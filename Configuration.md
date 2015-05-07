@@ -28,8 +28,5 @@ The content object properties are:
  - `includeInOutput` (Boolean) - Should the content be included in the output file (e.g. `dist/index.jsp`)
  - `includeInIndexHtml` - content be included in `dist/index.html`
 
-Examples:
- - [Single injection example](https://github.com/ramybenaroya/ember-index/wiki/Single-Injection-Example)
-
- - [Multiple injection example](https://github.com/ramybenaroya/ember-index/wiki/Multiple-Injection-Example)
+[Examples](https://github.com/ramybenaroya/ember-index/wiki/Examples)
 
