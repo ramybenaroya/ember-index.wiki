@@ -1,0 +1,62 @@
+#####Single Content Injection example
+The following code:
+```javascript
+// Brocfile.js
+var EmberAddon = require('ember-cli/lib/broccoli/ember-app');
+var app = new EmberApp({
+    'ember-index': {
+        output: 'index.jsp'
+        content: {
+            file: 'example.txt',
+            includeInOutput: true
+            includeInIndexHtml: false
+        }
+    }
+});
+module.exports = app.toTree();
+```
+```
+// app/example.txt
+<!-- some content to inject -->
+```
+```html
+<!-- app/index.html -->
+...
+{{content for 'ember-index'}}
+
+<!DOCTYPE html>
+<html>
+  <head>
+     ....
+  </head>
+  <body>
+      ...
+  </body>
+</html>
+```
+Will result
+```html
+<!-- dist/index.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+      ...
+  </head>
+  <body>
+      ...
+  </body>
+</html>
+```
+```html
+<!-- dist/index.jsp -->
+<!-- some content to inject -->
+<!DOCTYPE html>
+<html>
+  <head>
+      ...
+  </head>
+  <body>
+      ...
+  </body>
+</html>
+```
