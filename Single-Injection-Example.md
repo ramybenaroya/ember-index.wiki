@@ -22,7 +22,7 @@ module.exports = app.toTree();
 ```html
 <!-- app/index.html -->
 ...
-{{content for 'ember-index'}}
+{{content-for 'ember-index'}}
 
 <!DOCTYPE html>
 <html>
