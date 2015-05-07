@@ -21,7 +21,6 @@ module.exports = app.toTree();
 ```
 ```html
 <!-- app/index.html -->
-...
 {{content-for 'ember-index'}}
 
 <!DOCTYPE html>
