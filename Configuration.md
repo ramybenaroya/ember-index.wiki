@@ -28,5 +28,5 @@ The content object properties are:
  - `includeInOutput` (Boolean) - Should the content be included in the output file (e.g. `dist/index.jsp`)
  - `includeInIndexHtml` - content be included in `dist/index.html`
 
-[Examples](https://github.com/ramybenaroya/ember-index/wiki/Examples)
+[See some examples](https://github.com/ramybenaroya/ember-index/wiki/Examples)
 
