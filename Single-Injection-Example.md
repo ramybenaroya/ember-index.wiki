@@ -17,7 +17,7 @@ module.exports = app.toTree();
 ```
 ```
 // app/example.txt
-<!-- some content to inject -->
+<!-- some content from exapmle.txt -->
 ```
 ```html
 <!-- app/index.html -->
@@ -49,7 +49,7 @@ Will result
 ```
 ```html
 <!-- dist/index.jsp -->
-<!-- some content to inject -->
+<!-- some content from exapmle.txt -->
 <!DOCTYPE html>
 <html>
   <head>
