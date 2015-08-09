@@ -7,12 +7,12 @@ var app = new EmberApp({
     'ember-index': {
         output: 'index.jsp'
         content: [{
-            id: 'content-1',
+            key: 'content-1',
             file: 'example1.txt',
             includeInOutput: true
             includeInIndexHtml: false
         },{
-            id: 'content-2',
+            key: 'content-2',
             file: 'example2.txt',
             includeInOutput: true
             includeInIndexHtml: true
