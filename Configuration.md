@@ -23,7 +23,7 @@ If falsy, no duplication will be made.
 #### content (Array|Object)
 This object describes the dynamic content to inject. It can also be an array of these objects for multiple injection.
 The content object properties are:
- - `id` (String) (mandatory for multiple injection only)
+ - `key` (String) (mandatory for multiple injection only)
  - `file` (String) - File name which contains the content
  - `includeInOutput` (Boolean) - Should the content be included in the output file (e.g. `dist/index.jsp`)
  - `includeInIndexHtml` - content be included in `dist/index.html`
