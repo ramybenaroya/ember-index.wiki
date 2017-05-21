@@ -20,6 +20,19 @@ var app = new EmberApp({
 This code will output 'dist/index.jsp'.  
 If falsy, no duplication will be made.
 
+#### destDir (String). Default: `'.'`
+The file location of the duplicated of 'dist/index`.
+```javascript
+// Brocfile.js
+var app = new EmberApp({
+    'ember-index': {
+        output: 'index.jsp',
+        destDir: 'export',
+    }
+});
+```
+This code will output 'dist/export/index.jsp'.
+
 #### content (Array|Object)
 This object describes the dynamic content to inject. It can also be an array of these objects for multiple injection.
 The content object properties are:
