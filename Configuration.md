@@ -27,7 +27,7 @@ The file location of the duplicated of 'dist/index`.
 var app = new EmberApp({
     'ember-index': {
         output: 'index.jsp',
-        destDir: 'export',
+        destDir: 'export'
     }
 });
 ```
